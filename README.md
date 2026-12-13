@@ -1,5 +1,7 @@
 # DewDirector
 
+**简体中文** · [English](README.en.md)
+
 Visual Event Editor for Stardew Valley
 
 DewDirector 是面向《星露谷物语》1.6 Mod 作者的独立剧情事件编辑器。你可以在地图上安排角色走位和镜头移动，编辑对话与分支，并在导出事件脚本前预览整段剧情。
@@ -22,6 +24,9 @@ DewDirector 是面向《星露谷物语》1.6 Mod 作者的独立剧情事件编
 | 播放预览 | 单独播放角色动作，或从头、从指定指令播放整段事件，支持暂停、单步和调速 |
 | 演出效果 | 预览淡入淡出、黑屏、闪屏、环境光、角色抖动和头顶文字等效果 |
 | 工作区 | 保存和恢复编辑进度，管理地图与角色资源，切换界面语言，重新扫描资源目录 |
+
+## 界面截图
+
 <img width="684" height="404" alt="屏幕截图 2026-12-13 193445" src="https://github.com/user-attachments/assets/612a7cf5-3001-4b09-a0cd-43a6848da4d8" />
 
 <img width="683" height="408" alt="image" src="https://github.com/user-attachments/assets/67a03937-0693-4adb-8484-7b73d256b3f5" />
