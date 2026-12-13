@@ -1,0 +1,347 @@
+{
+  "???": {
+    "label": "???",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Monsters/Shadow Brute.png"
+  },
+  "Abigail": {
+    "label": "阿比盖尔",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Abigail.png",
+    "portrait": "Portraits/Abigail.png"
+  },
+  "Alex": {
+    "label": "亚历克斯",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Alex.png",
+    "portrait": "Portraits/Alex.png"
+  },
+  "Bear": {
+    "label": "熊",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Bear.png",
+    "portrait": "Portraits/Bear.png"
+  },
+  "Birdie": {
+    "label": "贝啼",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Birdie.png",
+    "portrait": "Portraits/Birdie.png"
+  },
+  "Bouncer": {
+    "label": "门卫",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Bouncer.png",
+    "portrait": "Portraits/Bouncer.png"
+  },
+  "Caroline": {
+    "label": "卡洛琳",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Caroline.png",
+    "portrait": "Portraits/Caroline.png"
+  },
+  "Clint": {
+    "label": "克林特",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Clint.png",
+    "portrait": "Portraits/Clint.png"
+  },
+  "Demetrius": {
+    "label": "德米特里厄斯",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Demetrius.png",
+    "portrait": "Portraits/Demetrius.png"
+  },
+  "Dwarf": {
+    "label": "矮人",
+    "w": 16,
+    "h": 24,
+    "path": "Characters/Dwarf.png",
+    "portrait": "Portraits/Dwarf.png"
+  },
+  "Elliott": {
+    "label": "艾利欧特",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Elliott.png",
+    "portrait": "Portraits/Elliott.png"
+  },
+  "Emily": {
+    "label": "艾米丽",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Emily.png",
+    "portrait": "Portraits/Emily.png"
+  },
+  "Evelyn": {
+    "label": "艾芙琳",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Evelyn.png",
+    "portrait": "Portraits/Evelyn.png"
+  },
+  "Fizz": {
+    "label": "菲兹",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Fizz.png",
+    "portrait": "Portraits/Fizz.png"
+  },
+  "George": {
+    "label": "乔治",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/George.png",
+    "portrait": "Portraits/George.png"
+  },
+  "Gil": {
+    "label": "吉尔",
+    "w": 16,
+    "h": 32,
+    "portrait": "Portraits/Gil.png"
+  },
+  "Governor": {
+    "label": "州长",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Governor.png",
+    "portrait": "Portraits/Governor.png"
+  },
+  "Grandpa": {
+    "label": "爷爷",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Grandpa.png",
+    "portrait": "Portraits/Grandpa.png"
+  },
+  "Gunther": {
+    "label": "冈瑟",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Gunther.png",
+    "portrait": "Portraits/Gunther.png"
+  },
+  "Gus": {
+    "label": "格斯",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Gus.png",
+    "portrait": "Portraits/Gus.png"
+  },
+  "Haley": {
+    "label": "海莉",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Haley.png",
+    "portrait": "Portraits/Haley.png"
+  },
+  "Harvey": {
+    "label": "哈维",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Harvey.png",
+    "portrait": "Portraits/Harvey.png"
+  },
+  "Henchman": {
+    "label": "仆从",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Henchman.png",
+    "portrait": "Portraits/Henchman.png"
+  },
+  "Jas": {
+    "label": "贾斯",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Jas.png",
+    "portrait": "Portraits/Jas.png"
+  },
+  "Jodi": {
+    "label": "乔迪",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Jodi.png",
+    "portrait": "Portraits/Jodi.png"
+  },
+  "Kent": {
+    "label": "肯特",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Kent.png",
+    "portrait": "Portraits/Kent.png"
+  },
+  "Krobus": {
+    "label": "科罗布斯",
+    "w": 16,
+    "h": 24,
+    "path": "Characters/Krobus.png",
+    "portrait": "Portraits/Krobus.png"
+  },
+  "Leah": {
+    "label": "莉亚",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Leah.png",
+    "portrait": "Portraits/Leah.png"
+  },
+  "Leo": {
+    "label": "雷欧",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/ParrotBoy.png",
+    "portrait": "Portraits/ParrotBoy.png"
+  },
+  "Lewis": {
+    "label": "刘易斯",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Lewis.png",
+    "portrait": "Portraits/Lewis.png"
+  },
+  "Linus": {
+    "label": "莱纳斯",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Linus.png",
+    "portrait": "Portraits/Linus.png"
+  },
+  "Marlon": {
+    "label": "马龙",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Marlon.png",
+    "portrait": "Portraits/Marlon.png"
+  },
+  "Marnie": {
+    "label": "玛妮",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Marnie.png",
+    "portrait": "Portraits/Marnie.png"
+  },
+  "Maru": {
+    "label": "玛鲁",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Maru.png",
+    "portrait": "Portraits/Maru.png"
+  },
+  "Mister Qi": {
+    "label": "Mister Qi",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/MrQi.png",
+    "portrait": "Portraits/MrQi.png"
+  },
+  "Morris": {
+    "label": "莫里斯",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Morris.png",
+    "portrait": "Portraits/Morris.png"
+  },
+  "Old Mariner": {
+    "label": "Old Mariner",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Mariner.png"
+  },
+  "Pam": {
+    "label": "潘姆",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Pam.png",
+    "portrait": "Portraits/Pam.png"
+  },
+  "Penny": {
+    "label": "潘妮",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Penny.png",
+    "portrait": "Portraits/Penny.png"
+  },
+  "Pierre": {
+    "label": "皮埃尔",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Pierre.png",
+    "portrait": "Portraits/Pierre.png"
+  },
+  "Robin": {
+    "label": "罗宾",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Robin.png",
+    "portrait": "Portraits/Robin.png"
+  },
+  "SafariGuy": {
+    "label": "SafariGuy",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/SafariGuy.png",
+    "portrait": "Portraits/SafariGuy.png"
+  },
+  "Sam": {
+    "label": "山姆",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Sam.png",
+    "portrait": "Portraits/Sam.png"
+  },
+  "Sandy": {
+    "label": "桑迪",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Sandy.png",
+    "portrait": "Portraits/Sandy.png"
+  },
+  "Sebastian": {
+    "label": "塞巴斯蒂安",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Sebastian.png",
+    "portrait": "Portraits/Sebastian.png"
+  },
+  "Shane": {
+    "label": "谢恩",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Shane.png",
+    "portrait": "Portraits/Shane.png"
+  },
+  "Vincent": {
+    "label": "文森特",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Vincent.png",
+    "portrait": "Portraits/Vincent.png"
+  },
+  "Welwick": {
+    "label": "维尔维克",
+    "w": 16,
+    "h": 32
+  },
+  "Willy": {
+    "label": "威利",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Willy.png",
+    "portrait": "Portraits/Willy.png"
+  },
+  "Wizard": {
+    "label": "法师",
+    "w": 16,
+    "h": 32,
+    "path": "Characters/Wizard.png",
+    "portrait": "Portraits/Wizard.png"
+  }
+}

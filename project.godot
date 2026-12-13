@@ -1,0 +1,42 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="DewDirector"
+config/description="Visual Event Editor for Stardew Valley"
+config/version="0.1.0 Beta"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+boot_splash/bg_color=Color(0.23313025, 0.50862354, 0.44305658, 1)
+config/icon="res://assets/icon.png"
+config/windows_native_icon="res://assets/icon.ico"
+
+[display]
+
+window/size/viewport_width=1360
+window/size/viewport_height=820
+
+[dotnet]
+
+project/assembly_name="DewDirector"
+
+[internationalization]
+
+locale/fallback="zh_CN"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
